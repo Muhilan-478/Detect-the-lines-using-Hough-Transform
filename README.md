@@ -36,8 +36,8 @@ To implement a basic lane detection pipeline using OpenCV by completing missing 
 
 ##  Developed By
 
-* **Name:** ASHWIN BAALAJI V K
-* **Register No:** 212225230026
+* **Name:** A.MUHILAN
+* **Register No:** 212225240092
 
 ##  Algorithm & Explanation
 
